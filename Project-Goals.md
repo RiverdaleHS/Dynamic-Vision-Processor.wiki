@@ -4,6 +4,7 @@ Input:
 Camera Description File(s)
     * Focal Length
     * Height off of ground
+    * Good color range
 Target Description File(s)
     * Height of target off of ground
     * Shape and size of shape
