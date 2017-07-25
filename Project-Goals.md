@@ -2,9 +2,13 @@ Goal: To create a program capable of finding the best FRC targets from an image 
 
 Input:
 Camera Description File(s)
+* Focal Length
+* Height off of ground
 Target Description File(s)
+* Height of target off of ground
+* Shape and size of shape
 Robot Description File
-
+* Robot hostname
 Output:
 Distance and angle to found targets sent to robot.
 
