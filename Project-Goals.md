@@ -3,7 +3,7 @@ Goal: To create a program capable of finding the best FRC targets from an image 
 Input:
 *     Camera Description File(s)
 *     Focal Length
-*     Height off of ground
+*     Distance From Ground (Camera Height)
 *     Good color range to mask
 
 Target Description File(s)
